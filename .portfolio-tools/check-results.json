@@ -1,0 +1,29 @@
+{
+  "passed": 24,
+  "checks": [
+    "Desktop has no horizontal overflow",
+    "Page title",
+    "Three project previews",
+    "Frontend filter",
+    "Full stack filter",
+    "All projects filter",
+    "Project dialog opens",
+    "Dialog has correct content",
+    "Body scroll locks for dialog",
+    "Project dialog closes",
+    "Email links use supplied address",
+    "Light theme activates",
+    "Dark theme activates",
+    "All section anchors resolve",
+    "Unique element ids",
+    "No horizontal overflow at 320px",
+    "No horizontal overflow at 375px",
+    "No horizontal overflow at 390px",
+    "No horizontal overflow at 768px",
+    "No horizontal overflow at 1024px",
+    "Mobile menu opens",
+    "Mobile menu state",
+    "Mobile menu closes on navigation",
+    "Copy email reports outcome"
+  ]
+}
